@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NYobak</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: [cline1] 100px [cline2] 100px [cline3] ;
+            grid-template-rows: [rline1] 50px [rline2] 500px [rlile3];
+        }
+        .ow {
+            background-color: blanchedalmond;
+            margin: 5px;
+            border: solid;
+        }
+        .menu {
+            background-color: aquamarine;
+
+        }
+        .kontak {
+            background-color: aquamarine;
+        }
+        .content {
+            background-color: aqua;
+            grid-column-start: [cline2];
+            grid-column-end: [cline3];
+            grid-row-start: [rline2];
+            grid-row-end: [rline3];
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="menu ow">
+            <p>Menu</p>
+        </div>
+        <div class="kontak ow">
+            <p>Kontak</p>
+        </div>
+        <div class="nothing ow">
+            <p>sjjsjjs</p>
+        </div>
+        <div class="content ow">
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolores temporibus, atque similique fugit commodi officiis sed ipsam dolorem, nulla laborum dicta recusandae. Commodi voluptates nisi dolore porro eius qui corporis. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Unde repellendus itaque facere iure, officia eaque similique, quis, earum cumque animi ut dolores dolorum modi! Culpa est laudantium sapiente cupiditate iure!</p>
+        </div>
+    </div>
+</body>
+</html>

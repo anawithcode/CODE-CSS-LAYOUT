@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Area</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: 100px auto 100px;
+            grid-template-rows: 100px auto 50px;
+            grid-template-areas: 
+            "option option option"
+            ". content ."
+            "ending ending ending";
+        }
+        .option {
+            background-color: bisque;
+            grid-area: option;
+            border:solid;
+            width: 50px;
+            height: 35px;
+            display: flex;
+            justify-content: center;
+            align-items: center;         
+        }
+        .content {
+            background-color: aquamarine;
+            grid-area: content;
+            width: 300px;
+            
+        }
+        .ending {
+            background-color: antiquewhite;
+            grid-area: ending;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="option">
+            <p>Menu</p>
+        </div>
+        <div class="content">
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aspernatur nesciunt recusandae distinctio vitae minus doloremque, reiciendis quasi amet neque laboriosam pariatur et exercitationem nulla consequuntur quisquam odit natus, quidem totam. Lorem ipsum dolor, sit amet consectetur adipisicing elit. A, consectetur. Unde blanditiis ullam cum laboriosam quia! Iure, reprehenderit, est voluptate facere perferendis nobis quo ducimus pariatur voluptatibus quisquam similique odit.</p>
+        </div>
+        <div class="ending">
+            <h2>bye bye bye bye bye</h2>
+        </div>
+    </div>
+</body>
+</html>
